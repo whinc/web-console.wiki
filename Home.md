@@ -10,7 +10,7 @@ Welcome to the chrome-console wiki!
 **v0.1**
 
 * 实现 console 面板
-    * 支持 console 的 log/warn/error/debug/info
+    * 支持 console 的 log/warn/error/info
     * 支持 console 的 clear
 * 实现 network 面板
   * 支持展示 XMLHttpRequest 请求的概略信息
